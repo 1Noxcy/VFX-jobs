@@ -1,6 +1,6 @@
 # Veille offres jeu vidéo
 
-Vérifie les pages carrières de studios toutes les 5 h, détecte les offres nouvelles / fermées,
+Vérifie les pages carrières de studios toutes les heures, détecte les offres nouvelles / fermées,
 alerte sur Discord, et les affiche dans `index.html`.
 
 ## Mise en route (≈10 min)

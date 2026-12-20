@@ -3,7 +3,7 @@ import json, os, re, time, datetime as dt
 from html.parser import HTMLParser
 import requests
 
-UA = {"User-Agent": "Mozilla/5.0 (veille-offres perso; 1 requete par studio / 5h)"}
+UA = {"User-Agent": "Mozilla/5.0 (veille-offres perso; 1 requete par studio / heure)"}
 # --- Pertinence selon le CV : Real-Time VFX Artist / Unreal Generalist (Niagara, Blueprints, Landscape, Level Design, lighting) ---
 VFX = r"vfx|\bfx\b|niagara|effets? sp\u00e9ciaux|effets? visuels|visual effects|realtime effects|real-time effects"
 CORE = VFX + r"|technical artist|tech artist|artiste technique|shader|material artist|lighting artist|artiste (d.)?\u00e9clairage|lighter\b|level artist|artiste de niveaux?|unreal (generalist|artist)|g\u00e9n\u00e9raliste unreal"
